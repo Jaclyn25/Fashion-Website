@@ -1,0 +1,107 @@
+/* Beauty & Care Styles */
+.main-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.beauty-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.beauty-card {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.beauty-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.beauty-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.beauty-card:hover .beauty-image {
+    transform: scale(1.05);
+}
+
+.beauty-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    color: white;
+    padding: 25px 20px;
+    transform: translateY(0);
+    transition: all 0.3s ease;
+}
+
+.beauty-card:hover .beauty-overlay {
+    padding-bottom: 30px;
+}
+
+.beauty-category {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    margin-bottom: 5px;
+    font-weight: 300;
+}
+
+.beauty-title {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 12px;
+    line-height: 1.3;
+}
+
+.beauty-brands {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.brand-pill {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+.brand-pill:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.05);
+}
+
+
+.beauty-card.skincare:hover {
+    border: 2px solid #3498db;
+}
+
+.beauty-card.makeup:hover {
+    border: 2px solid #e74c3c;
+}
+
+.beauty-card.haircare:hover {
+    border: 2px solid #9b59b6;
+}
+
+.beauty-card.fragrance:hover {
+    border: 2px solid #2ecc71;
+}

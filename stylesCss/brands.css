@@ -1,0 +1,118 @@
+/* Brands Styles */
+.brands-categories {
+    margin-top: 40px;
+}
+
+.category-section {
+    margin-bottom: 50px;
+}
+
+.category-title {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid;
+}
+
+.category-title.luxury {
+    color: #d4af37;
+    border-color: #d4af37;
+}
+
+.category-title.midrange {
+    color: #e74c3c;
+    border-color: #e74c3c;
+}
+
+.category-title.youth {
+    color: #9b59b6;
+    border-color: #9b59b6;
+}
+
+.category-title.sport {
+    color: #3498db;
+    border-color: #3498db;
+}
+
+.category-title.arabic {
+    color: #2ecc71;
+    border-color: #2ecc71;
+}
+
+.category-title.sustainable {
+    color: #27ae60;
+    border-color: #27ae60;
+}
+
+.brands-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.brand-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.brand-card:hover {
+    transform: translateY(-5px);
+}
+
+.brand-logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: white;
+}
+
+.brand-logo.luxury {
+    background: #d4af37;
+}
+
+.brand-logo.midrange {
+    background: #e74c3c;
+}
+
+.brand-logo.youth {
+    background: #9b59b6;
+}
+
+.brand-logo.sport {
+    background: #3498db;
+}
+
+.brand-logo.arabic {
+    background: #2ecc71;
+}
+
+.brand-logo.sustainable {
+    background: #27ae60;
+}
+
+.brand-card h3 {
+    margin: 10px 0 5px;
+    color: #333;
+}
+
+.brand-origin {
+    color: #666;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.brand-desc {
+    color: #777;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}

@@ -1,0 +1,77 @@
+/* Fashion Secerts */
+.secrets-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.secret-card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border-left: 5px solid;
+}
+
+.secret-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.secret-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.secret-card h3 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+}
+
+.secret-tips {
+    list-style: none;
+    padding: 0;
+}
+
+.secret-tips li {
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+    position: relative;
+    padding-left: 20px;
+}
+
+.secret-tips li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #27ae60;
+    font-weight: bold;
+}
+
+/* Colors for each category */
+.secret-card.shopping {
+    border-left-color: #e74c3c;
+}
+
+.secret-card.fabric {
+    border-left-color: #3498db;
+}
+
+.secret-card.body {
+    border-left-color: #9b59b6;
+}
+
+.secret-card.care {
+    border-left-color: #2ecc71;
+}
+
+.secret-card.color {
+    border-left-color: #f39c12;
+}
+
+.secret-card.season {
+    border-left-color: #1abc9c;
+}
