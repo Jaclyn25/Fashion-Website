@@ -9,9 +9,19 @@
     <link rel="stylesheet" href="stylesCss/body.css">
     <link rel="stylesheet" href="stylesCss/color.css">
     <link rel="stylesheet" href="stylesCss/footer.css">
+    <link rel="stylesheet" href="stylesCss/nav.css">
 </head>
 
 <body>
+     <nav class="navbar">
+        <a href="index.html" class="nav-logo">✨ Fashion World</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="page1.html" class="active">Categories</a>
+            <!-- هذا الرابط سينقلك لأسفل الصفحة عند الفوتر -->
+            <a href="#contact">Contact Us</a>
+        </div>
+    </nav>
     <div class="welcome">
         <div class="container">
             <h1>Color Matching Guide</h1>
@@ -276,7 +286,7 @@
             </div>
         </div>
     </div>
-    <footer class="site-footer">
+    <footer class="site-footer" id="contact">
         <div class="footer-content">
             <p>&copy; 2025 Jacqueline — Made with care • Built with HTML and CSS</p>
             <div class="footer-links">

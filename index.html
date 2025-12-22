@@ -4,37 +4,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fashion</title>
-    <link rel="icon" type="image/x-icon" href="media\th.webp">
+    <title>Fashion World</title>
+    <!-- قمت بتعديل السلاش لضمان عمل الأيقونة -->
+    <link rel="icon" type="image/x-icon" href="media/th.webp">
     <link rel="stylesheet" href="stylesCss/body.css">
     <link rel="stylesheet" href="stylesCss/footer.css">
-    <!-- <meta http-equiv="refresh" content="5; url=page.html"> -->
+    <link rel="stylesheet" href="stylesCss/nav.css">
+
+    <style>
+        /* إضافة بسيطة لجعل النزول للفوتر ناعم وسلس */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
 </head>
 
 <body>
+    <!-- (1) بداية الـ Header الجديد -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo">✨ Fashion World</a>
+        <div class="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="page1.html">Categories</a>
+            <!-- هذا الرابط سينقلك لأسفل الصفحة عند الفوتر -->
+            <a href="#contact">Contact Us</a>
+        </div>
+    </nav>
+    <!-- نهاية الـ Header -->
+
     <div class="welcome">
         <h1>✨ Welcome to Our Fashion World ✨</h1>
-        <img id="imgWelcome" src="media/beautiful-young-woman-with-shopping-bags.jpg">
+        <!-- تعديل المسار ليعمل بشكل صحيح -->
+        <img id="imgWelcome" src="media/beautiful-young-woman-with-shopping-bags.jpg" alt="Welcome Image">
+
         <h3>
             Step into a world where style meets confidence.
             We bring you the latest fashion trends, premium collections, and carefully curated outfits designed to
-            elevate your look every single day.</h3>
+            elevate your look every single day.
+        </h3>
 
-        <h3>At our fashion hub, we believe that every piece tells a story — your story.
+        <h3>
+            At our fashion hub, we believe that every piece tells a story — your story.
             Whether you're searching for elegant classics, bold modern designs, or comfortable everyday wear,
-            we offer styles that match every personality and occasion.</h3>
-
+            we offer styles that match every personality and occasion.
+        </h3>
 
         <h3>
             Discover unique collections, explore endless inspirations, and shop effortlessly with a smooth
-            and
-            enjoyable browsing experience.
+            and enjoyable browsing experience.
             Let fashion be your language, your identity, and your way to shine.
         </h3>
 
-        <a id="WelcomeNext" href="page1.html">Next Page</a>
+        <!-- تم تحسين نص الزر -->
+        <a id="WelcomeNext" href="page1.html">Start Exploring ➜</a>
     </div>
-    <footer class="site-footer">
+
+    <!-- (2) إضافة id="contact" هنا لكي يعمل زر التواصل -->
+    <footer class="site-footer" id="contact">
         <div class="footer-content">
             <p>&copy; 2025 Jacqueline — Made with care • Built with HTML and CSS</p>
             <div class="footer-links">
